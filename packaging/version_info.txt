@@ -1,0 +1,31 @@
+# UTF-8
+#
+# Windows version resource, shown on the .exe's Properties > Details tab.
+# Keep the numbers in step with ramcore_gui.__version__.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          '040904B0',
+          [StringStruct('CompanyName', 'RamCore'),
+           StringStruct('FileDescription', 'RamCore - CPU, GPU and memory stress tester'),
+           StringStruct('FileVersion', '1.0.0.0'),
+           StringStruct('InternalName', 'RamCore'),
+           StringStruct('OriginalFilename', 'RamCore.exe'),
+           StringStruct('ProductName', 'RamCore'),
+           StringStruct('ProductVersion', '1.0.0.0')])
+      ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
